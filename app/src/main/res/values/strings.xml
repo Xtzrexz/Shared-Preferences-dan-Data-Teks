@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SharedPreferencesExample</string>
+    <string name="judul">Shared Preferences</string>
+    <string name="save_data">Save data</string>
+    <string name="load_data">Load data</string>
+    <string name="nama_pertama">Nama Pertama</string>
+    <string name="nama_terakhir">Nama Terakhir</string>
+    <string name="output_data">Output Data</string>
+    <string name="next_activity">Next Activity</string>
+</resources>
